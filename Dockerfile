@@ -1,6 +1,6 @@
 FROM alpine:3.20
 RUN apk add --no-cache curl unzip ca-certificates \
-  && curl -fsSL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/download/v25.3.6/Xray-linux-64.zip \
+  && curl -fsSL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip \
   && mkdir -p /app \
   && unzip -o /tmp/xray.zip -d /app \
   && chmod +x /app/xray \
